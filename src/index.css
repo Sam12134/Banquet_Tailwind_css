@@ -1,0 +1,46 @@
+@import "tailwindcss";
+ @font-face{
+  font-family: shasha;
+  src: url("public/fonts2/feel.ttf");
+  
+} 
+@font-face{
+  font-family: maza;
+  src: url("public/font3/Bebas.ttf");
+  
+} 
+.basa{
+  background-image: url("public/assets/hero-banner-1.webp");
+  background-repeat: no-repeat;
+  background-color:rgb(88, 75, 75);
+  background-blend-mode:multiply;
+
+background-size: cover;
+
+}
+.casa{
+  background-image: url("public/assets/hero-banner-1.webp");
+  background-repeat: no-repeat;
+ 
+  background-size: cover;
+
+
+}
+.sasa{
+  background-image: url("public/assets/contact-bg.webp");
+  background-repeat: no-repeat;
+ background-size: cover;
+ object-fit: fill;
+
+
+
+}
+ .feels{
+  font-weight: 90;
+  font-family: shasha;
+
+} 
+.profile{
+  font-weight: 90;
+  font-family: maza;
+}
